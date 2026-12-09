@@ -1,45 +1,37 @@
-.navbar{
-    background-color: transparent;
-    backdrop-filter: blur(30px);
+.links:hover{
+    color:#2E9B4F;
 }
 
-body{
-    background-image: url(./welcome-page-img.png);
-    height: 100vh;
-    width: 100%;
-    object-fit: contain;
-    background-size: cover;
-    background-repeat: no-repeat;
-}
-
-.container{
-    border: 2px solid black;
-}
-
-.welcome-heading{
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-.text{
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-.text-container{
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-.btns button{
-    border-radius: 24px;
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    transition: 0.7s ease-in;
-}
-
-.btns button:hover {
-    color: white;
-    background-color: #228b47;
+.booking-btn:hover{
     cursor: pointer;
-    transition: scale(1.1);
+    background-color: green;
+    color: white;
+    border: none;
+}
 
+.hero-img{
+    border-radius: 20px;
+}
+.search-btn:hover{
+        cursor: pointer;
+}
+
+.service-cards{
+    transition: transform 1.2s ease-in;
+}
+.service-cards:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 2px 5px 5px 2px rgb(205, 203, 203);
+}
+
+.social-links{
+    transition: 0.8s ease-in-out;
+}
+
+.social-links:hover{
+    cursor: pointer;
+    transform: translateY(-20px);
 }
 
 
