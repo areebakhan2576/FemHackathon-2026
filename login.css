@@ -1,0 +1,143 @@
+.navbar{
+    background-color: #f3f3f3 ;
+}
+
+
+.wrapper-2{
+    position: relative;
+    width:500px;
+    height: auto;
+    background-color: #f3f3f3 ;
+    /* border: 2px solid; */
+    box-shadow: 2px 8px 8px 1px gainsboro;
+    backdrop-filter: blur(90px);
+    border-radius: 20px;
+    margin: auto;
+    top: 150px;
+ 
+}
+
+.login{
+    width:100%;
+    padding:50px;
+}
+
+.login h1{
+    font-size:2.8em;
+    text-align: center;
+    padding-bottom: 30px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: underline;
+}
+
+.input-box2{
+    position: relative;
+    width: 100%;
+    height:50px;
+    border-bottom: 2px solid rgb(171, 231, 171);
+    margin: 30px 0;
+}
+
+.input-box2 label{
+    position: absolute;
+    top:50%;
+    left:10px;
+    transform: translateY(-50%);
+    letter-spacing: 1px;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #1D5FA8;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-box2 input:focus~label,
+.input-box2 input:not(:placeholder-shown) ~label{
+    top:2px;
+}
+
+.input-box2 input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-weight: 450;
+
+}
+
+.icon-2{
+    position: absolute;
+    right: 10px;
+    line-height: 50px;
+    font-size: 1.2em;
+    color:#1D5FA8;
+}
+
+.remember-forgot2{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1em;
+    color: #1D5FA8;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.remember-forgot2 label input{
+    accent-color:#1D5FA8;
+}
+
+.remember-forgot2 a{
+    text-decoration: none;
+    font-weight: bold;
+    color:#1D5FA8;
+}
+.remember-forgot2 a:hover{
+    text-decoration: underline;
+}
+
+.btn-2{
+    width: 300px;
+    margin: 50px 50px;
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2pxs solid black;
+    border-radius: 10px;
+     color: white;
+    background-color:#2E9B4F;
+    transition: 0.7s ease-in;
+}
+.btn-2:hover{
+    color:#2E9B4F;
+    background-color: white;
+    cursor: pointer;
+    transition: scale(1.1);
+}
+
+.login-register2{
+    display: flex;
+    justify-content: center;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+    color: #1D5FA8;
+}
+.login-register2 a{
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: bold;
+    color: #2E9B4F;
+}
+.login-register2 a:hover{
+    text-decoration: underline;
+}
+
+.social-links{
+    transition: 0.8s ease-in-out;
+}
+
+.social-links:hover{
+    cursor: pointer;
+    transform: translateY(-20px);
+    /* color: rgb(11, 11, 51); */
+}

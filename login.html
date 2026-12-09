@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Sahulat</title>
+</head>
+<body>
+    <!-- navbar start -->
+<nav class="fixed w-full z-20 top-0 start-0 border-default">
+    <div class="navbar container-fluid  flex flex-wrap items-center justify-between p-4">
+        <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <img src="./sahulat logo.png" class="h-10 w-40 ml-50 " alt="sahulat logo">
+        </a>
+        <p class="text-blue-900 text-sm tracking-wide font-semibold mr-30 ">Professional Home Service,Just a Click Away!
+        </p>
+    </div>
+</nav>
+<!-- navber end  -->
+
+<!-- login card  -->
+
+ <div class="wrapper-2 ">
+        <div class="login">
+            <h1 class="text-green-600">Login</h1>
+            <form id="login-form">
+
+            <div class="input-box2">
+                <i class="icon-2 fa-solid fa-envelope"></i>
+                <input type="text" id="email" placeholder="">
+                 <label for="">Email/Username</label>
+            </div>
+
+             <div class="input-box2">
+                <i class=" icon-2 fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="">
+                <label for="">Password</label>
+            </div>
+
+            <div class="remember-forgot2">
+               <label><input type="checkbox"> Remember me?</label>
+               <a href="">Fogot Password?</a>
+            </div>
+            
+            <button type="submit" class="btn-2 border-2">Login</button>
+            <div class="login-register2">
+                <p>Don't have an account? <a href="./signup.html">Resgister Link</a></p>
+            </div>
+            </form>
+        </div>
+    </div>
+    <!-- login card end  -->
+
+    <!-- footer start -->
+      <footer class="text-gray-600 body-font bg-blue-900 mt-65">
+  <div class="container-fluid px-30 py-3 mx-auto flex items-center sm:flex-row flex-col">
+     <a href="welcome.html"
+     class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
+      <img class="w-30 h-15 hover:cursor-pointer" src="./sahulat logo.png" alt="">
+    </a>
+    <p class="text-md text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4">Making everyday life a little easier, one service at a time.
+    </p>
+    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+      <a class=" social-links text-white">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+        </svg>
+      </a>
+      <a class=" social-links ml-3 text-white">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+        </svg>
+      </a>
+      <a class="social-links ml-3 text-white">
+        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+        </svg>
+      </a>
+      <a class="social-links ml-3 text-white">
+        <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+          <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+          <circle cx="4" cy="4" r="2" stroke="none"></circle>
+        </svg>
+      </a>
+    </span>
+  </div>
+</footer>
+      <!-- footer end  -->
+
+
+
+ <script src="login.js"></script>   
+</body>
+</html>

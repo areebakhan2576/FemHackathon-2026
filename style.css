@@ -1,0 +1,35 @@
+.links:hover{
+    color:#2E9B4F;
+}
+
+.booking-btn:hover{
+    cursor: pointer;
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+.hero-img{
+    border-radius: 20px;
+}
+.search-btn:hover{
+        cursor: pointer;
+}
+
+.service-cards{
+    transition: transform 1.2s ease-in;
+}
+.service-cards:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 2px 5px 5px 2px rgb(205, 203, 203);
+}
+
+.social-links{
+    transition: 0.8s ease-in-out;
+}
+
+.social-links:hover{
+    cursor: pointer;
+    transform: translateY(-20px);
+}

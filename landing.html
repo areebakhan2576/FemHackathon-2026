@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Sahulat</title>
+</head>
+
+<body>
+    <!-- navbar start  -->
+    <nav class="bg-white fixed w-full z-20 top-0 start-0 border-default">
+        <div class="container-fluid  flex flex-wrap items-center justify-between mx-auto p-4 px-15">
+            <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="./sahulat logo.png" class="h-10 w-40 " alt="sahulat logo">
+            </a>
+            <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                <button id="languageToggle" class="flex items-center gap-1 rounded-full border border-green-700
+         px-4 py-2 text-sm font-semibold text-green-700
+         hover:bg-green-700 hover:text-white transition duration-300">
+                    <span id="languageText">اردو</span>
+                    <span>🌐</span>
+                </button>
+                <button
+                    class="booking-btn text-green-900 font-medium border-gray-300 border-2 rounded-full px-4 py-2 ml-2">My
+                    Bookings</button>
+                <button data-collapse-toggle="navbar-sticky" type="button"
+                    class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                    aria-controls="navbar-sticky" aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                            d="M5 7h14M5 12h14M5 17h14" />
+                    </svg>
+                </button>
+
+            </div>
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+                <ul
+                    class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+                    <li>
+                        <a href="landing.html"
+                            class="links block py-2 px-3 text-blue-800 bg-brand rounded-sm md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="#services"
+                            class="links block py-2 px-3 text-blue-800  text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</a>
+                    </li>
+                    <li>
+                        <a href="providers.html"
+                            class="links block py-2 px-3 text-blue-800  text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Providers </a>
+                    </li>
+                    <li>
+                        <a href="works.html"
+                            class="block py-2 px-3 text-blue-800  text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">How
+                            its work</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar  end  -->
+
+    <!-- hero section start  -->
+    <section class="text-gray-600 body-font mt-25 bg-gray-100">
+        <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+            <div
+                class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+                <h2 class="text-green-700 font-bold sm:text-1xl"> .YOUR EVERYDAY HELPER</h2>
+                <h1 class="title-font lg:text-7xl text-4xl mb-4 mt-4 font-bold text-blue-900">Life gets easier <br>with <span
+                        class="text-green-800">sahulat</span> </h1>
+                <p class="mb-8 leading-relaxed text-gray-600 sm:text-1xl ">Trusted help for your home, health and
+                    everyday needs — <br> all in one place.</p>
+
+                <div class="flex w-full md:justify-start justify-center items-end">
+                    <div class="relative w-full md:w-full lg:w-full xl:w-1/2">
+                        <input type="text" id="hero-field" name="hero-field"
+                            placeholder="What service do you need today?"
+                            class="w-full bg-white rounded-lg border border-gray-100  focus:ring-2 focus:ring-green-200 focus:border-green-500 text-base outline-none text-gray-700 py-3 pl-4 pr-28 leading-8 transition-colors duration-200 ease-in-out" />
+                        <button
+                            class="search-btn font-bold absolute right-2 top-1/2 -translate-y-1/2 text-white bg-green-600 hover:bg-green-700 rounded-md px-5 py-2 transition">
+                            Find Help 
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class=" lg:max-w-lg  md:w-1/2 w-5/6 mr-20">
+                <img class="hero-img object-cover object-center rounded-lg h-120" alt="hero" src="./hero-img.png">
+            </div>
+        </div>
+    </section>
+    <!-- hero section end  -->
+
+     <!-- service section start-->
+
+     <section id="services" class="text-gray-600 body-font">
+  <div class="container px-5 py-10 mx-auto">
+    <div class="flex flex-wrap w-full mb-20">
+      <div class="lg:w-1/2 w-full mb-6 lg:mb-0">
+        <p class="text-green-600 font-bold mb-2">EXPLORE SAHULAT</p>
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">What Can We help <br> You with? </h1>
+      </div>
+      <p class=" leading-relaxed mt-20 text-gray-500 ml-100">Everyday essentials, just a few clicks away.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class=" xl:w-1/4 md:w-1/2 p-4">
+        <div class=" service-cards bg-gray-100 p-6 rounded-lg">
+          <img class="h-70 rounded w-full object-cover object-center mb-6" src="./home-service.png" alt="content">
+          <a href="providers.html">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Home Services</h2>
+        </a>
+          <p class="leading-relaxed font-medium text-gray-400">Repairs, cleaing & more</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="service-cards bg-gray-100 p-6 rounded-lg">
+          <img class="h-70 rounded w-full object-cover object-center mb-6" src="./health service.png" alt="content">
+          <a href="providers.html">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Health</h2>
+          </a>
+          <p class="leading-relaxed font-medium text-gray-400">Doctors & appointment</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="service-cards bg-gray-100 p-6 rounded-lg">
+          <img class="h-70 rounded w-full object-cover object-center mb-6" src="./bill service.png" alt="content">
+          <a href="providers.html">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Bills & Top-ups</h2>
+          </a>
+          <p class="leading-relaxed font-medium text-gray-400">Pay bills, recharge easily</p>
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="service-cards bg-gray-100 p-6 rounded-lg">
+          <img class="h-70 rounded w-full object-cover object-center mb-6" src="./education service.png" alt="content">
+          <a href="providers.html">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Education</h2>
+          </a>
+          <p class="leading-relaxed font-medium text-gray-400">Tutors & learning support</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+     <!-- footer start -->
+      <footer class="text-gray-600 body-font bg-blue-900 mt-40">
+  <div class="container px-5 py-3 mx-auto flex items-center sm:flex-row flex-col">
+     <a href="index.html
+     " class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
+      <img class="w-30 h-15 hover:cursor-pointer" src="./sahulat logo.png" alt="">
+    </a>
+    <p class="text-md text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4">Making everyday life a little easier, one service at a time.
+    </p>
+    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+      <a class=" social-links text-white">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+        </svg>
+      </a>
+      <a class=" social-links ml-3 text-white">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+        </svg>
+      </a>
+      <a class="social-links ml-3 text-white">
+        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+        </svg>
+      </a>
+      <a class="social-links ml-3 text-white">
+        <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+          <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+          <circle cx="4" cy="4" r="2" stroke="none"></circle>
+        </svg>
+      </a>
+    </span>
+  </div>
+</footer>
+      <!-- footer end  -->
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
