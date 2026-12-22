@@ -2,19 +2,22 @@
     background-color: #f3f3f3 ;
 }
 
+body{
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
 
-.wrapper-2{
-    position: relative;
-    width:500px;
+ .wrapper-2{
+    width: 90%;
+    max-width: 500px;
     height: auto;
-    background-color: #f3f3f3 ;
-    /* border: 2px solid; */
+    background-color: #f3f3f3;
     box-shadow: 2px 8px 8px 1px gainsboro;
     backdrop-filter: blur(90px);
     border-radius: 20px;
-    margin: auto;
-    top: 150px;
- 
+    margin: 170px auto 60px;
 }
 
 .login{
@@ -74,14 +77,17 @@
     color:#1D5FA8;
 }
 
-.remember-forgot2{
+ .remember-forgot2{
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
     font-size: 1.1em;
     color: #1D5FA8;
     margin-bottom: 10px;
     letter-spacing: 1px;
 }
+
 .remember-forgot2 label input{
     accent-color:#1D5FA8;
 }
@@ -95,24 +101,26 @@
     text-decoration: underline;
 }
 
-.btn-2{
-    width: 300px;
-    margin: 50px 50px;
+ .btn-2{
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 40px auto;
     padding: 10px;
     font-size: 1.2em;
     font-weight: bold;
     letter-spacing: 1px;
-    border: 2pxs solid black;
     border-radius: 10px;
-     color: white;
-    background-color:#2E9B4F;
+    color: white;
+    background-color: #2E9B4F;
     transition: 0.7s ease-in;
 }
+
 .btn-2:hover{
     color:#2E9B4F;
     background-color: white;
     cursor: pointer;
-    transition: scale(1.1);
+    transform: scale(1.1);
 }
 
 .login-register2{
@@ -140,4 +148,8 @@
     cursor: pointer;
     transform: translateY(-20px);
     /* color: rgb(11, 11, 51); */
+}
+
+footer{
+    margin-top: auto;
 }

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,9 @@
     <link rel="stylesheet" href="landing.css">
     <title>sahulat</title>
 </head>
+
 <body>
-      <!-- navbar start  -->
+    <!-- navbar start  -->
     <nav class="bg-white fixed w-full z-20 top-0 start-0 border-default">
         <div class="container-fluid  flex flex-wrap items-center justify-between mx-auto p-4 px-15">
             <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
@@ -50,7 +52,8 @@
                     </li>
                     <li>
                         <a href="providers.html"
-                            class="links block py-2 px-3 text-blue-800  text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Providers </a>
+                            class="links block py-2 px-3 text-blue-800  text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Providers
+                        </a>
                     </li>
                     <li>
                         <a href="works.html"
@@ -63,16 +66,12 @@
     </nav>
     <!-- navbar  end  -->
 
-       <!-- Search and Filters -->
+    <!-- Search and Filters -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 mt-40">
 
         <!-- Search -->
         <div class="relative md:col-span-1">
-            <input
-                type="text"
-                id="search"
-                placeholder="⌕  Search by name or service"
-                oninput="filterProviders()"
+            <input type="text" id="search" placeholder="⌕  Search by name or service" oninput="filterProviders()"
                 class="w-full border border-gray-200 rounded-xl px-4 py-4 outline-none focus:ring-2 focus:ring-green-600 bg-white">
         </div>
 
@@ -91,8 +90,7 @@
         </select>
 
         <!-- Area -->
-        <select id="area"
-            onchange="filterProviders()"
+        <select id="area" onchange="filterProviders()"
             class="border border-gray-200 rounded-xl px-4 py-4 bg-white outline-none focus:ring-2 focus:ring-green-600">
 
             <option value="">All Areas</option>
@@ -109,19 +107,17 @@
 
 
     <!-- Provider Cards start -->
-    <div id="providerList"
-        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div id="providerList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
 
         <!-- Card 1 -->
         <div class="provider-card  bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="Ahmed Home Care"
-            data-category="Plumbing"
-            data-area="Gulshan-e-Iqbal">
+            data-name="Ahmed Home Care" data-category="Plumbing" data-area="Gulshan-e-Iqbal">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-green-100 text-green-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-green-100 text-green-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img2.webp" alt="">
                 </div>
 
@@ -150,9 +146,10 @@
 
                 <span class="text-sm text-amber-700 font-semibold">+ 8 years</span>
                 <a href="./ahmed.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
 
             </div>
@@ -162,13 +159,12 @@
 
         <!-- Card 2 -->
         <div class="provider-card bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="BrightFix Electricians"
-            data-category="Electrical"
-            data-area="DHA">
+            data-name="BrightFix Electricians" data-category="Electrical" data-area="DHA">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img4.webp" alt="">
                 </div>
 
@@ -198,21 +194,21 @@
                 <span class="text-sm text-amber-700 font-semibold">+ 6 years</span>
 
                 <a href="./BrightFix.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
             </div>
         </div>
-         <!-- Card 3 -->
+        <!-- Card 3 -->
         <div class="provider-card bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="CleanNest Services"
-            data-category="Home Cleaning"
-            data-area="Gulshan-e-Iqbal">
+            data-name="CleanNest Services" data-category="Home Cleaning" data-area="Gulshan-e-Iqbal">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-green-100 text-green-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-green-100 text-green-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img5.webp" alt="">
                 </div>
 
@@ -241,9 +237,10 @@
 
                 <span class="text-sm text-amber-700 font-semibold">+ 5 years</span>
                 <a href="./cleanest.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
             </div>
 
@@ -252,13 +249,12 @@
 
         <!-- Card 4 -->
         <div class="provider-card bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="Ayesha Appliance Repair"
-            data-category="Appliance Repair"
-            data-area="Malir">
+            data-name="Ayesha Appliance Repair" data-category="Appliance Repair" data-area="Malir">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-orange-100 text-orange-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-orange-100 text-orange-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img1.webp" alt="">
                 </div>
 
@@ -287,9 +283,10 @@
 
                 <span class="text-sm text-amber-700 font-semibold">+ 4 years</span>
                 <a href="./ayesha.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-700 hover:cursor-pointer hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
 
             </div>
@@ -299,13 +296,12 @@
 
         <!-- Card 5 -->
         <div class="provider-card bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="CarePoint Clinic"
-            data-category="General Physician"
-            data-area="Clifton">
+            data-name="CarePoint Clinic" data-category="General Physician" data-area="Clifton">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img6.webp" alt="">
                 </div>
 
@@ -334,9 +330,10 @@
 
                 <span class="text-sm text-amber-700 font-semibold">+ 10 years</span>
                 <a href="./carepoint.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:cursor-pointer hover:bg-green-700 hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:cursor-pointer hover:bg-green-700 hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
 
             </div>
@@ -345,13 +342,12 @@
 
         <!-- Card 6 -->
         <div class="provider-card bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-xl hover:-translate-y-1 transition duration-300"
-            data-name="LearnWithSara"
-            data-category="Home Tutoring"
-            data-area="Gulshan-e-Iqbal">
+            data-name="LearnWithSara" data-category="Home Tutoring" data-area="Gulshan-e-Iqbal">
 
             <div class="flex justify-between items-center mb-5">
 
-                <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center text-xl font-bold">
+                <div
+                    class="w-12 h-12 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center text-xl font-bold">
                     <img src="./img3.jpg" alt="">
                 </div>
 
@@ -380,9 +376,10 @@
 
                 <span class="text-sm text-amber-700 font-semibold">+ 7 years</span>
                 <a href="./sara.html">
-                <button class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:cursor-pointer hover:bg-green-700 hover:text-white transition">
-                    View Profile →
-                </button>
+                    <button
+                        class="bg-green-100 text-green-800 px-4 py-2 rounded-lg text-sm font-semibold hover:cursor-pointer hover:bg-green-700 hover:text-white transition">
+                        View Profile →
+                    </button>
                 </a>
 
             </div>
@@ -396,45 +393,55 @@
         No providers found. Try different filters.
     </p>
 
-</section>
-        <!-- provider cards end  -->
+    </section>
+    <!-- provider cards end  -->
 
- <!-- footer start -->
-      <footer class="text-gray-600 body-font bg-blue-900 mt-40">
-  <div class="container px-5 py-3 mx-auto flex items-center sm:flex-row flex-col">
-     <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-      <img class="w-30 h-15 hover:cursor-pointer" src="./sahulat logo.png" alt="">
-    </a>
-    <p class="text-md text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4">Making everyday life a little easier, one service at a time.
-    </p>
-    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
-      <a class=" social-links text-white">
-        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
-        </svg>
-      </a>
-      <a class=" social-links ml-3 text-white">
-        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-          <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
-        </svg>
-      </a>
-      <a class="social-links ml-3 text-white">
-        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
-          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-          <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
-        </svg>
-      </a>
-      <a class="social-links ml-3 text-white">
-        <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
-          <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
-          <circle cx="4" cy="4" r="2" stroke="none"></circle>
-        </svg>
-      </a>
-    </span>
-  </div>
-</footer>
-      <!-- footer end  -->
-    
-      <script src="app.js"></script>
+    <!-- footer start -->
+    <footer class="bg-blue-900 ">
+        <div class="flex flex-col md:flex-row items-center gap-4 px-5 lg:px-32 py-5 text-center md:text-left">
+            <a href="welcome.html">
+                <img class="w-28 h-auto" src="./sahulat logo.png" alt="">
+            </a>
+            <p class="text-md text-white sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4">Making
+                everyday life a little easier, one service at a time.</p>
+
+            <span class="inline-flex md:ml-auto">
+                <a class="social-links text-white">
+                    <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        class="w-5 h-5" viewBox="0 0 24 24">
+                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4 V7a1 1 0 011-1h3z"></path>
+                    </svg>
+                </a>
+                <a class="social-links ml-3 text-white">
+                    <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        class="w-5 h-5" viewBox="0 0 24 24">
+                        <path
+                            d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z">
+                        </path>
+                    </svg>
+                </a>
+                <a class="social-links ml-3 text-white">
+                    <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+                    </svg>
+                </a>
+                <a class="social-links ml-3 text-white">
+                    <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+                        <path stroke="none"
+                            d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z">
+                        </path>
+                        <circle cx="4" cy="4" r="2" stroke="none"></circle>
+                    </svg>
+                </a>
+            </span>
+        </div>
+    </footer>
+    <!-- footer end  -->
+
+    <script src="app.js"></script>
 </body>
+
 </html>

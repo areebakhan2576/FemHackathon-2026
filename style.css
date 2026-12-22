@@ -5,16 +5,16 @@
 
 body{
     background-image: url(./welcome-page-img.png);
-    height: 100vh;
-    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-attachment: fixed;
     object-fit: contain;
     background-size: cover;
     background-repeat: no-repeat;
+     display: flex;
+    flex-direction: column;
 }
 
-.container{
-    border: 2px solid black;
-}
 
 .welcome-heading{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -41,3 +41,8 @@ body{
     transition: scale(1.1);
 
 }
+
+footer{
+    margin-top: auto;
+}
+
